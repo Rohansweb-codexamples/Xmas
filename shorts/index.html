@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10243b">
+<title>The Star That Went Missing | Rohans Web Shorts</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="cinema" id="cinema">
+  <header class="topbar"><a href="../" class="brand">CHRISTMAS WONDERLAND</a><span class="film-tag">ROHANS WEB ORIGINAL · 01</span><a href="../village.html" class="back">Back to the village</a></header>
+  <section class="stage" aria-label="Animated Christmas film">
+    <canvas id="film" width="1920" height="1080"></canvas>
+    <div class="letterbox top"></div><div class="letterbox bottom"></div>
+    <div class="opening" id="opening"><div class="opening-kicker">A NORTH POLE STORY</div><h1>The Star<br>That Went Missing</h1><p>One little light. Three unlikely friends. One very big Christmas.</p><button id="begin">Watch film <span>▶</span></button></div>
+    <div class="subtitle" id="subtitle"><span id="chapter">CHAPTER ONE</span><p id="line"></p></div>
+    <div class="film-end" id="filmEnd"><span>THE END</span><h2>Christmas shines brighter together.</h2><button id="again">Watch again</button></div>
+    <div class="loading" id="loading">Preparing the North Pole…</div>
+  </section>
+  <footer class="controls">
+    <button class="round" id="play" aria-label="Play or pause">Ⅱ</button>
+    <div class="track"><div class="track-meta"><span id="clock">00:00</span><span>THE STAR THAT WENT MISSING</span><span id="total">01:24</span></div><input id="seek" type="range" min="0" max="84" step=".05" value="0" aria-label="Seek film"><div class="progress" id="progress"></div></div>
+    <button class="control" id="mute">SOUND OFF</button><button class="control" id="fullscreen">FULL SCREEN</button>
+  </footer>
+</main>
+<audio id="music" src="../viacheslavstarostin-we-wish-you-a-merry-christmas-444573.mp3" preload="none" loop></audio>
+<script src="story.js"></script>
+</body>
+</html>
